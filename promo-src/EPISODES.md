@@ -14,7 +14,7 @@ One Reel every 3 days at 19:10, auto-posted by Claude. Account was suspended onc
 Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - [x] truckzy-3d, knotsy-3d, unarrow-3d, truckzy-3d-2c (beach) — posted 23–26.11.
 - [x] unarrow-3d-2b (rooftop) — posted 2.12. 10:35.
-- [ ] truckzy-3d-3 (snow pizza) — in IG IDB. Caption: "Snow day in the mountains and the pizza is getting COLD 🍕❄️ Can you clear the frozen lot in time? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #pizza #snow #cute #animation #mobilegame #reels"
+- [x] truckzy-3d-3 (snow pizza) — posted 5.12. 19:30. Caption: "Snow day in the mountains and the pizza is getting COLD 🍕❄️ Can you clear the frozen lot in time? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #pizza #snow #cute #animation #mobilegame #reels"
 - [ ] knotsy-3d-3 (candy land) — NOT yet in IG IDB. Caption: "It's Nora's birthday in Candy Land 🎂🍭 but she got tangled on her own cake! Can you save the party? 💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #birthday #cute #animation #mobilegame #reels"
 - [ ] knotsy-3d-2b (bedroom) — in IG IDB. Caption: "Bedtime for Milo, Nora's little brother 🐱🌙 He got tangled even worse! Can you set him free? 🧡\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #cute #animation #satisfying #mobilegame #reels"
 - [ ] unarrow-3d-3 (cherry-blossom station) — NOT yet in IG IDB. Caption: "Zip must catch the LAST TRAIN 🚆🌸 but the platform is packed! Can you clear the way? ➡️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #train #cute #animation #arrowpuzzle #mobilegame #reels"
@@ -47,7 +47,8 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - Ep4: knotsy-3d-3 (candy land birthday) — TikTok 3.12 19:00.
 - Ep5: unarrow-3d-3 (cherry-blossom train station) — TikTok 4.12 19:00.
 - Ep6: truckzy-3d-4 (desert canyon, fire truck + kitten on cactus) — TikTok 5.12 19:00 (verified 2.12.).
-- Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built 4.12. on the rebuilt toolkit; TikTok 6.12 19:00.
+- Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built on the rebuilt toolkit; TikTok scheduled 6.12 19:00 (verified 5.12.). Next free TikTok day: 7.12.
+- Stats 5.12.: Truckzy desert 68 views / 4 likes in first hours; IG 36 followers.
 - Stats 28.11. (TikTok, 7 days): 490 views, 11 likes, 1 follower; 3D story ads beat gameplay videos.
 
 ## Gotchas
