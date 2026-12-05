@@ -1,0 +1,57 @@
+# Magna Games – 3D story episodes (every 2 days)
+
+NOTE 4.12.: the old scratchpad (/tmp/.../scratchpad/promo) was wiped by a container reset — all old ad3d pages + render scripts were lost. Toolkit rebuilt in /home/claude/promo (durable) and mirrored to git repo unarrow-privacy/promo-src/ (backup). Always work from /home/claude/promo.
+
+User only wants 3D story ads like truckzy-3d (characters + story + puzzle solve + endcard). No gameplay-capture videos.
+
+## RULE (user, 24.11.): every episode needs a NEW SCENE / ENVIRONMENT, not just a new story.
+Replace the whole "world" block (ground, background, props, lighting, sky). Never reuse a previous episode's environment. Puzzle layout should also look different.
+Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet).
+Ideas not used yet: space station / moon, jungle temple, farm barn, night market with lanterns, autumn forest, volcano island, pirate ship deck, haunted (cute) castle, ice cave, hot-air-balloon sky, toy shop, rainy city street, lighthouse cliff.
+
+## INSTAGRAM (user 28.11.: "instagram radi svako tri dana")
+One Reel every 3 days at 19:10, auto-posted by Claude. Account was suspended once (27.11., restored) — keep it to ONE post per firing, no other actions on IG.
+Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
+- [x] truckzy-3d, knotsy-3d, unarrow-3d, truckzy-3d-2c (beach) — posted 23–26.11.
+- [x] unarrow-3d-2b (rooftop) — posted 2.12. 10:35.
+- [ ] truckzy-3d-3 (snow pizza) — in IG IDB. Caption: "Snow day in the mountains and the pizza is getting COLD 🍕❄️ Can you clear the frozen lot in time? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #pizza #snow #cute #animation #mobilegame #reels"
+- [ ] knotsy-3d-3 (candy land) — NOT yet in IG IDB. Caption: "It's Nora's birthday in Candy Land 🎂🍭 but she got tangled on her own cake! Can you save the party? 💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #birthday #cute #animation #mobilegame #reels"
+- [ ] knotsy-3d-2b (bedroom) — in IG IDB. Caption: "Bedtime for Milo, Nora's little brother 🐱🌙 He got tangled even worse! Can you set him free? 🧡\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #cute #animation #satisfying #mobilegame #reels"
+- [ ] unarrow-3d-3 (cherry-blossom station) — NOT yet in IG IDB. Caption: "Zip must catch the LAST TRAIN 🚆🌸 but the platform is packed! Can you clear the way? ➡️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #train #cute #animation #arrowpuzzle #mobilegame #reels"
+- [ ] truckzy-3d-4 (desert cactus kitten rescue) — NOT yet in IG IDB. Caption: "A kitten is stuck on a GIANT cactus 🌵🐱 Fire truck Tiny to the rescue… but the lot is jammed! Can you clear the way? 🚒\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #kitten #firetruck #cute #animation #mobilegame #reels"
+- [ ] knotsy-3d-4 (underwater reef, puppy Bubu) — NOT yet in IG IDB. Caption: "Bubu the puppy went diving 🐶🫧 and got tangled in the reef! His air is running out… can you set him free? 💙\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #puppy #underwater #cute #animation #mobilegame #reels"
+
+## Pipeline (toolkit in /home/claude/promo)
+1. web/ad3d/<game><N>.html — Three.js page (importmap → /node_modules/three), exposes window.renderFrame(t) (deterministic, t in seconds, 20 s) + HTML overlay (hook, bubble, timer, tap hand, stamp, endcard). Write a new world block per episode.
+2. Server: `cd /home/claude/promo/web && python3 -m http.server 8811 &`
+3. Test frames: `node render3d.cjs ad3d/<page>.html out/<name>test 1,3,6,10,14,16.5,18.5` → hstack sheet → look, fix framing.
+4. Full: `node render3d.cjs ad3d/<page>.html out/<name>` (30 fps JPGs) → `python3 audio.py <sfx.json> out/<name>.wav` → ffmpeg libx264 veryfast crf20 + aac → final/<game>-3d-N.mp4
+5. Copy to /home/claude/unarrow-privacy/social/, git pull --rebase, commit, push (relay needs it on GitHub Pages; ~2 min; a cached 404 → new filename).
+6. Copy to /mnt/user-data/outputs.
+7. Relay to TikTok IDB (inject LOAD FILES button on tiktok.com/@magna.games26 → relay.html popup → IndexedDB 'magna_promo' store 'f').
+8. TikTok Studio upload: schedule next free day 19:00. Caption typed only after "Preneseno"; hashtags one by one + Escape. "Nastaviti s objavljivanjem?" → "Objavi odmah". Verify in /tiktokstudio/content.
+9. Instagram: only via the every-3-days job (queue above).
+10. SendUserMessage short Bosnian note + the file.
+11. send_later +2 days for the next episode.
+
+## Story backlog (rotate Truckzy → Knotsy → Unarrow)
+- Unarrow 4: Zip's lost balloon floating to the portal 🎈 (new scene!)
+- Truckzy 5: snowplow / school bus / ice-cream truck… new scene
+- Knotsy 5: Nora at the beach / in space…
+- Unarrow 5: Zip's birthday surprise party 🎁
+
+## Episode log
+- Ep1 (3D): truckzy-3d, knotsy-3d, unarrow-3d — IG posted 23–24.11.
+- Ep2 (NEW SCENES): truckzy-3d-2c (beach), knotsy-3d-2b (bedroom), unarrow-3d-2b (city rooftop) — TikTok 26/27/28.11.
+- Ep3: truckzy-3d-3 (snowy mountain village, pizza) — TikTok 2.12 19:00.
+- Ep4: knotsy-3d-3 (candy land birthday) — TikTok 3.12 19:00.
+- Ep5: unarrow-3d-3 (cherry-blossom train station) — TikTok 4.12 19:00.
+- Ep6: truckzy-3d-4 (desert canyon, fire truck + kitten on cactus) — TikTok 5.12 19:00 (verified 2.12.).
+- Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built 4.12. on the rebuilt toolkit; TikTok 6.12 19:00.
+- Stats 28.11. (TikTok, 7 days): 490 views, 11 likes, 1 follower; 3D story ads beat gameplay videos.
+
+## Gotchas
+- Chrome: tabs_context_mcp createIfEmpty:true; innerWidth 0 → window minimized → open one fresh tab.
+- TikTok date picker opens upward and can be clipped — scroll up so the whole calendar is visible. Clicking an hour/minute row scrolls that value to center; step toward the target.
+- Scheduled TikTok posts cannot be edited, only deleted.
+- IG: NEVER press Escape in the Create dialog (discard prompt → "Odustani").
