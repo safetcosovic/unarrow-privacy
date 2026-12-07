@@ -48,7 +48,8 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - Ep5: unarrow-3d-3 (cherry-blossom train station) — TikTok 4.12 19:00.
 - Ep6: truckzy-3d-4 (desert canyon, fire truck + kitten on cactus) — TikTok 5.12 19:00 (verified 2.12.).
 - Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built on the rebuilt toolkit; TikTok scheduled 6.12 19:00 (verified 5.12.). Next free TikTok day: 7.12.
-- Ep8: unarrow-3d-4 (MOON BASE, Zip must catch the last rocket home; page ad3d/unarrow5.html) — TikTok 7.12 19:00. Next free TikTok day: 8.12.
+- Ep8: unarrow-3d-4 (MOON BASE, Zip must catch the last rocket home; page ad3d/unarrow5.html) — rendered 6.12., but Chrome was unreachable at the slot; posted on TikTok 7.12. 19:25 (immediately, under review). Next free TikTok day: 8.12.
+- Stats 7.12.: Knotsy reef 131 views, Truckzy desert 107 views / 5 likes.
 - Stats 5.12.: Truckzy desert 68 views / 4 likes in first hours; IG 36 followers.
 - Stats 28.11. (TikTok, 7 days): 490 views, 11 likes, 1 follower; 3D story ads beat gameplay videos.
 
