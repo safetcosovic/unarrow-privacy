@@ -15,7 +15,7 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - [x] truckzy-3d, knotsy-3d, unarrow-3d, truckzy-3d-2c (beach) — posted 23–26.11.
 - [x] unarrow-3d-2b (rooftop) — posted 2.12. 10:35.
 - [x] truckzy-3d-3 (snow pizza) — posted 5.12. 19:30. Caption: "Snow day in the mountains and the pizza is getting COLD 🍕❄️ Can you clear the frozen lot in time? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #pizza #snow #cute #animation #mobilegame #reels"
-- [ ] knotsy-3d-3 (candy land) — NOT yet in IG IDB. Caption: "It's Nora's birthday in Candy Land 🎂🍭 but she got tangled on her own cake! Can you save the party? 💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #birthday #cute #animation #mobilegame #reels"
+- [x] knotsy-3d-3 (candy land) — posted 8.12. 21:50. Caption: "It's Nora's birthday in Candy Land 🎂🍭 but she got tangled on her own cake! Can you save the party? 💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #birthday #cute #animation #mobilegame #reels"
 - [ ] knotsy-3d-2b (bedroom) — in IG IDB. Caption: "Bedtime for Milo, Nora's little brother 🐱🌙 He got tangled even worse! Can you set him free? 🧡\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #cute #animation #satisfying #mobilegame #reels"
 - [ ] unarrow-3d-3 (cherry-blossom station) — NOT yet in IG IDB. Caption: "Zip must catch the LAST TRAIN 🚆🌸 but the platform is packed! Can you clear the way? ➡️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #train #cute #animation #arrowpuzzle #mobilegame #reels"
 - [ ] truckzy-3d-4 (desert cactus kitten rescue) — NOT yet in IG IDB. Caption: "A kitten is stuck on a GIANT cactus 🌵🐱 Fire truck Tiny to the rescue… but the lot is jammed! Can you clear the way? 🚒\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #kitten #firetruck #cute #animation #mobilegame #reels"
@@ -50,7 +50,8 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - Ep6: truckzy-3d-4 (desert canyon, fire truck + kitten on cactus) — TikTok 5.12 19:00 (verified 2.12.).
 - Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built on the rebuilt toolkit; TikTok scheduled 6.12 19:00 (verified 5.12.). Next free TikTok day: 7.12.
 - Ep8: unarrow-3d-4 (MOON BASE, Zip must catch the last rocket home; page ad3d/unarrow5.html) — rendered 6.12., but Chrome was unreachable at the slot; posted on TikTok 7.12. 19:25 (immediately, under review). Next free TikTok day: 8.12.
-- Ep9: truckzy-3d-5 (FARM at golden hour, baby chick back to mom hen; page ad3d/truckzy5.html) — TikTok 8.12 19:00.
+- Ep9: truckzy-3d-5 (FARM at golden hour, baby chick back to mom hen; page ad3d/truckzy5.html) — TikTok scheduled 9.12 19:00 (verified 8.12.; the 8.12 slot was missed because Chrome was not reachable). Next free TikTok day: 10.12.
+- Stats 8.12.: Unarrow moon 361 views; IG 37 followers.
 - Stats 7.12.: Knotsy reef 131 views, Truckzy desert 107 views / 5 likes.
 - Stats 5.12.: Truckzy desert 68 views / 4 likes in first hours; IG 36 followers.
 - Stats 28.11. (TikTok, 7 days): 490 views, 11 likes, 1 follower; 3D story ads beat gameplay videos.
