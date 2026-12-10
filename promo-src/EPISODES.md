@@ -52,8 +52,9 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built on the rebuilt toolkit; TikTok scheduled 6.12 19:00 (verified 5.12.). Next free TikTok day: 7.12.
 - Ep8: unarrow-3d-4 (MOON BASE, Zip must catch the last rocket home; page ad3d/unarrow5.html) — rendered 6.12., but Chrome was unreachable at the slot; posted on TikTok 7.12. 19:25 (immediately, under review). Next free TikTok day: 8.12.
 - Ep9: truckzy-3d-5 (FARM at golden hour, baby chick back to mom hen; page ad3d/truckzy5.html) — TikTok scheduled 9.12 19:00 (verified 8.12.; the 8.12 slot was missed because Chrome was not reachable). Next free TikTok day: 10.12.
-- Ep10: knotsy-3d-5 (CHRISTMAS LIVING ROOM, Nora with Santa hat tangled in light-rings; page ad3d/knotsy5.html) — TikTok 10.12 19:00.
+- Ep10: knotsy-3d-5 (CHRISTMAS LIVING ROOM, Nora with Santa hat tangled in light-rings; page ad3d/knotsy5.html) — posted on TikTok 10.12. ~20:45 (immediately; slot passed). Next free TikTok day: 11.12.
 - NOTE 10.12.: container was replaced again; toolkit restored from unarrow-privacy/promo-src (npm i three@0.170.0 @fontsource/baloo-2 @fontsource/lilita-one).
+- Stats 10.12.: Truckzy farm 354 views / 16 likes (best like-rate so far), Unarrow moon 362.
 - Stats 8.12.: Unarrow moon 361 views; IG 37 followers.
 - Stats 7.12.: Knotsy reef 131 views, Truckzy desert 107 views / 5 likes.
 - Stats 5.12.: Truckzy desert 68 views / 4 likes in first hours; IG 36 followers.
