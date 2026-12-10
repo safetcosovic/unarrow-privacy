@@ -6,7 +6,7 @@ User only wants 3D story ads like truckzy-3d (characters + story + puzzle solve 
 
 ## RULE (user, 24.11.): every episode needs a NEW SCENE / ENVIRONMENT, not just a new story.
 Replace the whole "world" block (ground, background, props, lighting, sky). Never reuse a previous episode's environment. Puzzle layout should also look different.
-Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet) · U4(ep8) moon base landing pad + rocket + Earth in sky · T5(ep9) farm at golden hour (barn, hen house, windmill, cows).
+Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet) · U4(ep8) moon base landing pad + rocket + Earth in sky · T5(ep9) farm at golden hour (barn, hen house, windmill, cows) · K5(ep10) cozy Christmas living room (tree, fireplace, snowy window).
 Ideas not used yet: jungle temple, night market with lanterns, autumn forest, volcano island, pirate ship deck, haunted (cute) castle, ice cave, hot-air-balloon sky, toy shop, rainy city street, lighthouse cliff.
 
 ## INSTAGRAM (user 28.11.: "instagram radi svako tri dana")
@@ -22,6 +22,7 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - [ ] knotsy-3d-4 (underwater reef, puppy Bubu) — NOT yet in IG IDB. Caption: "Bubu the puppy went diving 🐶🫧 and got tangled in the reef! His air is running out… can you set him free? 💙\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #puppy #underwater #cute #animation #mobilegame #reels"
 - [ ] unarrow-3d-4 (moon base, last rocket home) — NOT yet in IG IDB. Caption: "Zip is lost on the MOON 🌙 and the last rocket home is leaving! But the landing pad is jammed… can you clear the way? 🚀\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #space #moon #cute #animation #mobilegame #reels"
 - [ ] truckzy-3d-5 (farm, baby chick back to mom) — NOT yet in IG IDB. Caption: "A baby chick got lost on the farm 🐣 Tiny must take it home to mom… but the farmyard is jammed! Can you clear the way? 🚚💛\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #farm #chick #cute #animation #mobilegame #reels"
+- [ ] knotsy-3d-5 (Christmas living room, Nora tangled in the lights) — NOT yet in IG IDB. Caption: "Nora was decorating the Christmas tree 🎄 and got tangled in the lights! Santa is almost here… can you set her free? 🎅💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #christmas #cute #animation #mobilegame #reels"
 
 ## Pipeline (toolkit in /home/claude/promo)
 1. web/ad3d/<game><N>.html — Three.js page (importmap → /node_modules/three), exposes window.renderFrame(t) (deterministic, t in seconds, 20 s) + HTML overlay (hook, bubble, timer, tap hand, stamp, endcard). Write a new world block per episode.
@@ -51,6 +52,8 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - Ep7: knotsy-3d-4 (underwater coral reef, puppy Bubu with bubble helmet) — built on the rebuilt toolkit; TikTok scheduled 6.12 19:00 (verified 5.12.). Next free TikTok day: 7.12.
 - Ep8: unarrow-3d-4 (MOON BASE, Zip must catch the last rocket home; page ad3d/unarrow5.html) — rendered 6.12., but Chrome was unreachable at the slot; posted on TikTok 7.12. 19:25 (immediately, under review). Next free TikTok day: 8.12.
 - Ep9: truckzy-3d-5 (FARM at golden hour, baby chick back to mom hen; page ad3d/truckzy5.html) — TikTok scheduled 9.12 19:00 (verified 8.12.; the 8.12 slot was missed because Chrome was not reachable). Next free TikTok day: 10.12.
+- Ep10: knotsy-3d-5 (CHRISTMAS LIVING ROOM, Nora with Santa hat tangled in light-rings; page ad3d/knotsy5.html) — TikTok 10.12 19:00.
+- NOTE 10.12.: container was replaced again; toolkit restored from unarrow-privacy/promo-src (npm i three@0.170.0 @fontsource/baloo-2 @fontsource/lilita-one).
 - Stats 8.12.: Unarrow moon 361 views; IG 37 followers.
 - Stats 7.12.: Knotsy reef 131 views, Truckzy desert 107 views / 5 likes.
 - Stats 5.12.: Truckzy desert 68 views / 4 likes in first hours; IG 36 followers.
