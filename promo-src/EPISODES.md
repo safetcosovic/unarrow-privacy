@@ -16,7 +16,7 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - [x] unarrow-3d-2b (rooftop) — posted 2.12. 10:35.
 - [x] truckzy-3d-3 (snow pizza) — posted 5.12. 19:30. Caption: "Snow day in the mountains and the pizza is getting COLD 🍕❄️ Can you clear the frozen lot in time? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #pizza #snow #cute #animation #mobilegame #reels"
 - [x] knotsy-3d-3 (candy land) — posted 8.12. 21:50. Caption: "It's Nora's birthday in Candy Land 🎂🍭 but she got tangled on her own cake! Can you save the party? 💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #birthday #cute #animation #mobilegame #reels"
-- [ ] knotsy-3d-2b (bedroom) — in IG IDB. Caption: "Bedtime for Milo, Nora's little brother 🐱🌙 He got tangled even worse! Can you set him free? 🧡\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #cute #animation #satisfying #mobilegame #reels"
+- [x] knotsy-3d-2b (bedroom) — posted 15.12. 15:05. Caption: "Bedtime for Milo, Nora's little brother 🐱🌙 He got tangled even worse! Can you set him free? 🧡\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #cute #animation #satisfying #mobilegame #reels"
 - [ ] unarrow-3d-3 (cherry-blossom station) — NOT yet in IG IDB. Caption: "Zip must catch the LAST TRAIN 🚆🌸 but the platform is packed! Can you clear the way? ➡️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #train #cute #animation #arrowpuzzle #mobilegame #reels"
 - [ ] truckzy-3d-4 (desert cactus kitten rescue) — NOT yet in IG IDB. Caption: "A kitten is stuck on a GIANT cactus 🌵🐱 Fire truck Tiny to the rescue… but the lot is jammed! Can you clear the way? 🚒\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #kitten #firetruck #cute #animation #mobilegame #reels"
 - [ ] knotsy-3d-4 (underwater reef, puppy Bubu) — NOT yet in IG IDB. Caption: "Bubu the puppy went diving 🐶🫧 and got tangled in the reef! His air is running out… can you set him free? 💙\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #puppy #underwater #cute #animation #mobilegame #reels"
@@ -55,8 +55,10 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - Ep9: truckzy-3d-5 (FARM at golden hour, baby chick back to mom hen; page ad3d/truckzy5.html) — TikTok scheduled 9.12 19:00 (verified 8.12.; the 8.12 slot was missed because Chrome was not reachable). Next free TikTok day: 10.12.
 - Ep10: knotsy-3d-5 (CHRISTMAS LIVING ROOM, Nora with Santa hat tangled in light-rings; page ad3d/knotsy5.html) — posted on TikTok 10.12. ~20:45 (immediately; slot passed). Next free TikTok day: 11.12.
 - NOTE 10.12.: container was replaced again; toolkit restored from unarrow-privacy/promo-src (npm i three@0.170.0 @fontsource/baloo-2 @fontsource/lilita-one).
-- Ep11: unarrow-3d-5 (ICE CAVE with glowing crystals, aurora outside, Santa's sleigh flies off with Zip; page ad3d/unarrow6.html) — TikTok 12.12 19:00.
+- Ep11: unarrow-3d-5 (ICE CAVE with glowing crystals, aurora outside, Santa's sleigh flies off with Zip; page ad3d/unarrow6.html) — rendered 12.12., but Chrome was unreachable until 15.12.; TikTok scheduled 15.12 19:00 (verified). Next free TikTok day: 16.12.
 - NOTE 11.12.: the IG job of 11.12 did not run (Chrome tool approval was not answered) — knotsy-3d-2b is still the next IG item.
+- Stats 15.12.: Knotsy Christmas 378 views / 11 likes, Truckzy farm 363 / 17; IG 44 followers.
+- Instagram gotcha (15.12.): sidebar "Kreiraj" now opens a small menu (Objavi / Videoprijenos / Oglas) → click "Objavi" FIRST, then inject into the input inside [role=dialog] only (the profile page has another file input = profile picture!).
 - Stats 10.12.: Truckzy farm 354 views / 16 likes (best like-rate so far), Unarrow moon 362.
 - Stats 8.12.: Unarrow moon 361 views; IG 37 followers.
 - Stats 7.12.: Knotsy reef 131 views, Truckzy desert 107 views / 5 likes.
