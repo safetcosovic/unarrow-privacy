@@ -6,8 +6,8 @@ User only wants 3D story ads like truckzy-3d (characters + story + puzzle solve 
 
 ## RULE (user, 24.11.): every episode needs a NEW SCENE / ENVIRONMENT, not just a new story.
 Replace the whole "world" block (ground, background, props, lighting, sky). Never reuse a previous episode's environment. Puzzle layout should also look different.
-Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet) · U4(ep8) moon base landing pad + rocket + Earth in sky · T5(ep9) farm at golden hour (barn, hen house, windmill, cows) · K5(ep10) cozy Christmas living room (tree, fireplace, snowy window) · U5(ep11) ice cave with crystals + aurora sky + Santa's sleigh.
-Ideas not used yet: jungle temple, night market with lanterns, autumn forest, volcano island, pirate ship deck, haunted (cute) castle, hot-air-balloon sky, toy shop, rainy city street, lighthouse cliff.
+Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet) · U4(ep8) moon base landing pad + rocket + Earth in sky · T5(ep9) farm at golden hour (barn, hen house, windmill, cows) · K5(ep10) cozy Christmas living room (tree, fireplace, snowy window) · U5(ep11) ice cave with crystals + aurora sky + Santa's sleigh · T6(ep12) night Christmas market (cobblestones, stalls, carousel, stage).
+Ideas not used yet: jungle temple, autumn forest, volcano island, pirate ship deck, haunted (cute) castle, hot-air-balloon sky, toy shop, rainy city street, lighthouse cliff.
 
 ## INSTAGRAM (user 28.11.: "instagram radi svako tri dana")
 One Reel every 3 days at 19:10, auto-posted by Claude. Account was suspended once (27.11., restored) — keep it to ONE post per firing, no other actions on IG.
@@ -24,6 +24,7 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - [ ] truckzy-3d-5 (farm, baby chick back to mom) — NOT yet in IG IDB. Caption: "A baby chick got lost on the farm 🐣 Tiny must take it home to mom… but the farmyard is jammed! Can you clear the way? 🚚💛\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #farm #chick #cute #animation #mobilegame #reels"
 - [ ] knotsy-3d-5 (Christmas living room, Nora tangled in the lights) — NOT yet in IG IDB. Caption: "Nora was decorating the Christmas tree 🎄 and got tangled in the lights! Santa is almost here… can you set her free? 🎅💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #christmas #cute #animation #mobilegame #reels"
 - [ ] unarrow-3d-5 (ice cave, Zip catches Santa's sleigh) — NOT yet in IG IDB. Caption: "Zip is helping Santa 🎅 but the ice cave is jammed and the sleigh is about to leave! Can you clear the way? 🛷❄️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #christmas #santa #cute #animation #mobilegame #reels"
+- [ ] truckzy-3d-6 (night Christmas market, Tiny delivers the tree) — NOT yet in IG IDB. Caption: "Tiny must deliver the Christmas tree to the market before the lights show 🎄✨ but the square is jammed! Can you clear the way? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #christmas #christmasmarket #cute #animation #mobilegame #reels"
 
 ## Pipeline (toolkit in /home/claude/promo)
 1. web/ad3d/<game><N>.html — Three.js page (importmap → /node_modules/three), exposes window.renderFrame(t) (deterministic, t in seconds, 20 s) + HTML overlay (hook, bubble, timer, tap hand, stamp, endcard). Write a new world block per episode.
@@ -57,6 +58,7 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - NOTE 10.12.: container was replaced again; toolkit restored from unarrow-privacy/promo-src (npm i three@0.170.0 @fontsource/baloo-2 @fontsource/lilita-one).
 - Ep11: unarrow-3d-5 (ICE CAVE with glowing crystals, aurora outside, Santa's sleigh flies off with Zip; page ad3d/unarrow6.html) — rendered 12.12., but Chrome was unreachable until 15.12.; TikTok scheduled 15.12 19:00 (verified). Next free TikTok day: 16.12.
 - NOTE 11.12.: the IG job of 11.12 did not run (Chrome tool approval was not answered) — knotsy-3d-2b is still the next IG item.
+- Ep12: truckzy-3d-6 (NIGHT CHRISTMAS MARKET, tree grows on the stage, snowman cheers, fireworks; page ad3d/truckzy6.html) — TikTok 16.12 19:00.
 - Stats 15.12.: Knotsy Christmas 378 views / 11 likes, Truckzy farm 363 / 17; IG 44 followers.
 - Instagram gotcha (15.12.): sidebar "Kreiraj" now opens a small menu (Objavi / Videoprijenos / Oglas) → click "Objavi" FIRST, then inject into the input inside [role=dialog] only (the profile page has another file input = profile picture!).
 - Stats 10.12.: Truckzy farm 354 views / 16 likes (best like-rate so far), Unarrow moon 362.
