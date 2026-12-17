@@ -58,7 +58,9 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - NOTE 10.12.: container was replaced again; toolkit restored from unarrow-privacy/promo-src (npm i three@0.170.0 @fontsource/baloo-2 @fontsource/lilita-one).
 - Ep11: unarrow-3d-5 (ICE CAVE with glowing crystals, aurora outside, Santa's sleigh flies off with Zip; page ad3d/unarrow6.html) — rendered 12.12., but Chrome was unreachable until 15.12.; TikTok scheduled 15.12 19:00 (verified). Next free TikTok day: 16.12.
 - NOTE 11.12.: the IG job of 11.12 did not run (Chrome tool approval was not answered) — knotsy-3d-2b is still the next IG item.
-- Ep12: truckzy-3d-6 (NIGHT CHRISTMAS MARKET, tree grows on the stage, snowman cheers, fireworks; page ad3d/truckzy6.html) — TikTok 16.12 19:00.
+- Ep12: truckzy-3d-6 (NIGHT CHRISTMAS MARKET, tree grows on the stage, snowman cheers, fireworks; page ad3d/truckzy6.html) — rendered 16.12.; GitHub Pages deploy had failed (transient "artifact metadata" error, fixed by re-running the workflow) and Chrome was unreachable; posted on TikTok 17.12. ~21:15 (immediately). Next free TikTok day: 18.12.
+- Stats 17.12.: Unarrow ice cave 141 views / 8 likes (2 days), Knotsy Christmas 379, Truckzy farm 369, Unarrow moon 367.
+- GitHub Pages gotcha (17.12.): if the relay returns ~9 KB, check `gh api repos/safetcosovic/unarrow-privacy/actions/runs` — a failed "Deploy static content to Pages" run can be fixed with `gh run rerun <id> -R safetcosovic/unarrow-privacy`.
 - Stats 15.12.: Knotsy Christmas 378 views / 11 likes, Truckzy farm 363 / 17; IG 44 followers.
 - Instagram gotcha (15.12.): sidebar "Kreiraj" now opens a small menu (Objavi / Videoprijenos / Oglas) → click "Objavi" FIRST, then inject into the input inside [role=dialog] only (the profile page has another file input = profile picture!).
 - Stats 10.12.: Truckzy farm 354 views / 16 likes (best like-rate so far), Unarrow moon 362.
