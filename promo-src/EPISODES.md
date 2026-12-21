@@ -6,8 +6,8 @@ User only wants 3D story ads like truckzy-3d (characters + story + puzzle solve 
 
 ## RULE (user, 24.11.): every episode needs a NEW SCENE / ENVIRONMENT, not just a new story.
 Replace the whole "world" block (ground, background, props, lighting, sky). Never reuse a previous episode's environment. Puzzle layout should also look different.
-Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet) · U4(ep8) moon base landing pad + rocket + Earth in sky · T5(ep9) farm at golden hour (barn, hen house, windmill, cows) · K5(ep10) cozy Christmas living room (tree, fireplace, snowy window) · U5(ep11) ice cave with crystals + aurora sky + Santa's sleigh · T6(ep12) night Christmas market (cobblestones, stalls, carousel, stage) · K6(ep13) toy shop (shelves of toys, toy train, rocking horse, giant drum).
-Ideas not used yet: jungle temple, autumn forest, volcano island, pirate ship deck, haunted (cute) castle, hot-air-balloon sky, rainy city street, lighthouse cliff.
+Used so far: T1 suburb yard+house · K1 flower garden stage · U1 neon grid void · T2 beach boardwalk + ice-cream kiosk · K2 kid's bedroom at night · U2 city rooftop at night · T3 snowy mountain village · K3 candy land birthday cake · U3 cherry-blossom train station · T4 desert canyon · K4 underwater coral reef (puppy Bubu, bubble helmet) · U4(ep8) moon base landing pad + rocket + Earth in sky · T5(ep9) farm at golden hour (barn, hen house, windmill, cows) · K5(ep10) cozy Christmas living room (tree, fireplace, snowy window) · U5(ep11) ice cave with crystals + aurora sky + Santa's sleigh · T6(ep12) night Christmas market (cobblestones, stalls, carousel, stage) · K6(ep13) toy shop (shelves of toys, toy train, rocking horse, giant drum) · U6(ep14) hot-air-balloon festival at sunrise (meadow, striped tents, bunting, picnic-blanket board, balloons in the sky).
+Ideas not used yet: jungle temple, autumn forest, volcano island, pirate ship deck, haunted (cute) castle, rainy city street, lighthouse cliff.
 
 ## INSTAGRAM (user 28.11.: "instagram radi svako tri dana")
 One Reel every 3 days at 19:10, auto-posted by Claude. Account was suspended once (27.11., restored) — keep it to ONE post per firing, no other actions on IG.
@@ -26,6 +26,7 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - [ ] unarrow-3d-5 (ice cave, Zip catches Santa's sleigh) — NOT yet in IG IDB. Caption: "Zip is helping Santa 🎅 but the ice cave is jammed and the sleigh is about to leave! Can you clear the way? 🛷❄️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #christmas #santa #cute #animation #mobilegame #reels"
 - [ ] truckzy-3d-6 (night Christmas market, Tiny delivers the tree) — NOT yet in IG IDB. Caption: "Tiny must deliver the Christmas tree to the market before the lights show 🎄✨ but the square is jammed! Can you clear the way? 🚚\n\nTruckzy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#truckzy #puzzle #christmas #christmasmarket #cute #animation #mobilegame #reels"
 - [ ] knotsy-3d-6 (toy shop, Nora in an elf hat) — NOT yet in IG IDB. Caption: "Nora snuck into the toy shop 🧸 and got tangled in the toy rings! The shop is about to close… can you set her free? 💜\n\nKnotsy is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#knotsy #puzzle #cat #toyshop #christmas #cute #animation #reels"
+- [ ] unarrow-3d-7 (balloon festival, Zip's first balloon ride) — NOT yet in IG IDB. Caption: "Zip's FIRST hot-air balloon ride 🎈 but the festival field is jammed and the last balloon is taking off! Can you clear the way? ☁️\n\nUnarrow is FREE on iPhone & Android 📲 Link in bio 🔗\n\n#unarrow #puzzle #hotairballoon #cute #animation #mobilegame #reels"
 
 ## Pipeline (toolkit in /home/claude/promo)
 1. web/ad3d/<game><N>.html — Three.js page (importmap → /node_modules/three), exposes window.renderFrame(t) (deterministic, t in seconds, 20 s) + HTML overlay (hook, bubble, timer, tap hand, stamp, endcard). Write a new world block per episode.
@@ -77,4 +78,4 @@ Queue (post top-most unposted; new episodes get appended; mark [x] when posted):
 - TikTok date picker opens upward and can be clipped — scroll up so the whole calendar is visible. Clicking an hour/minute row scrolls that value to center; step toward the target.
 - Scheduled TikTok posts cannot be edited, only deleted.
 - IG: NEVER press Escape in the Create dialog (discard prompt → "Odustani").
-
+- 21.12.: ep14 Unarrow 7 (unarrow7.html, hot-air-balloon festival) → unarrow-3d-7.mp4, TikTok scheduled 21.12. 19:00 (verified in content list). Relay must run on the profile page (Studio has COOP, opener is null). Render died at frame 520 (container sleep) → rendered the rest with a times list and renamed.
